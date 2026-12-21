@@ -27,14 +27,15 @@ Kathmandu, Nepal · Building useful products with thoughtful interfaces.
 
 ---
 
+
 ## `02 / contribution-grid`
 
 <div align="center">
 
-<!-- The workflow below generates this animation and commits it to the output branch. -->
-<img src="https://raw.githubusercontent.com/sanskarkarki/sanskarkarki/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" width="100%" />
+<img src="https://raw.githubusercontent.com/sanskarkarki/sanskarkarki/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
 
 </div>
+
 
 ---
 
