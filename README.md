@@ -64,7 +64,12 @@ Kathmandu, Nepal · Building useful products with thoughtful interfaces.
 
 - Responsive web experiences with motion-led interactions.
 - Useful tools and products with clean, practical interfaces.
-- Computer-vision and gesture-based interactive systems.
+- **HimPath** — Building an offline-first trekking companion for Nepal, with routes, maps, elevation profiles, and essential travel information.
+- **Toolverse** — Creating a collection of 1000+ practical browser-based tools designed to run locally on users' devices.
+- **Virtual Try-On** — Developing an AI-powered clothing try-on experience for fashion and e-commerce websites.
+- **Brainbox** — Exploring an AI-powered workspace that helps students learn, organize, and work smarter.
+- **Interactive Web Experiences** — Experimenting with Next.js, GSAP, Three.js, and modern UI libraries to create immersive digital experiences.
+
 
 ---
 
