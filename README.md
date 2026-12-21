@@ -8,7 +8,7 @@
 
 Kathmandu, Nepal · Building useful products with thoughtful interfaces.
 
-[Portfolio](https://sanskarkarki.com.np) · [GitHub](https://github.com/sanskarkarki)
+[Portfolio](https://sanskar-portfolio-sepia.vercel.app/) · [GitHub](https://github.com/sanskarkarki)
 
 </div>
 
@@ -42,10 +42,10 @@ Kathmandu, Nepal · Building useful products with thoughtful interfaces.
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| [Noire](https://github.com/sanskarkarki/noire) | Fine-dining restaurant website concept | TypeScript |
-| [Vyra Studio](https://github.com/sanskarkarki/vyra-studio) | Premium furniture brand experience | TypeScript |
-| [Construction Company Demo](https://github.com/sanskarkarki/constructon-company-demo) | Construction company website concept | TypeScript |
-| [Lingo-dingo](https://github.com/sanskarkarki/Lingo-dingo) | Language-learning project | Dart |
+| [Noire](https://noire-eight-psi.vercel.app/) | Fine-dining restaurant website concept | TypeScript |
+| [Vyra Studio](https://vyra-studio-seven.vercel.app/) | Premium furniture brand experience | TypeScript |
+| [Construction Company Demo](https://constructon-company-demo.vercel.app/) | Construction company website concept | TypeScript |
+| [Aurelia](https://sanskarkarki.github.io/aurelia/) | Restauramt|
 | [Sanskar Portfolio](https://github.com/sanskarkarki/Sanskar-portfolio) | Interactive, game-inspired developer portfolio | TypeScript |
 
 ---
