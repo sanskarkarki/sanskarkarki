@@ -45,7 +45,7 @@ Kathmandu, Nepal · Building useful products with thoughtful interfaces.
 | [Noire](https://noire-eight-psi.vercel.app/) | Fine-dining restaurant website concept | TypeScript |
 | [Vyra Studio](https://vyra-studio-seven.vercel.app/) | Premium furniture brand experience | TypeScript |
 | [Construction Company Demo](https://constructon-company-demo.vercel.app/) | Construction company website concept | TypeScript |
-| [Aurelia](https://sanskarkarki.github.io/aurelia/) | Restauramt|
+| [Aurelia](https://sanskarkarki.github.io/aurelia/) | Restaurant|
 | [Sanskar Portfolio](https://github.com/sanskarkarki/Sanskar-portfolio) | Interactive, game-inspired developer portfolio | TypeScript |
 
 ---
